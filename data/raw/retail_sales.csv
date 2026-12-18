@@ -1,0 +1,9 @@
+order_id,customer_id,customer_name,city,product_id,product_name,quantity,unit_price,order_date
+1001,C01,Arun,Chennai,P01,Laptop,1,50000,2026-01-01
+1002,C02,Priya,Coimbatore,P02,Mouse,2,500,2026-01-02
+1003,C01,Arun,Chennai,P03,Keyboard,1,1200,2026-01-03
+1004,C03,Ravi,Tirupur,P01,Laptop,1,50000,2026-01-04
+1005,C04,Kumar,Madurai,P02,Mouse,3,500,2026-02-01
+1006,C02,Priya,Coimbatore,P03,Keyboard,2,1200,2026-02-02
+1007,C05,Divya,Chennai,P04,Monitor,1,12000,2026-02-03
+1008,C03,Ravi,Tirupur,P04,Monitor,2,12000,2026-02-04
